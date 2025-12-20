@@ -1,4 +1,4 @@
-# 🛒 Simple E-Commerce Website
+# 🛒 E-Commerce Web Application (Shopping Cart system)
 
 A simple and responsive e-commerce website built using HTML,
 CSS, and JavaScript.\
